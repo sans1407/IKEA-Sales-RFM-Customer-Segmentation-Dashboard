@@ -83,17 +83,15 @@ Implemented Power BI bookmarks, bookmark navigator, action buttons and page navi
 ## Dashboard Preview
 
 ### Home Page
-![IKEA Customer Analytics - Home Page](Home-page.png)
+![IKEA Customer Analytics - Home Page](Home%20page.png)
 
 ### Business Overview
-![IKEA Customer Analytics - Business Overview by Customers](overview-page-by-customer.png)
-![IKEA Customer Analytics - Business Overview by Revenue](overview-page-by-Revenue.png)
-
+![IKEA Customer Analytics - Business Overview by Customers](overview%20page%20by%20customer.png)
+![IKEA Customer Analytics - Business Overview by Revenue](overview%20page%20by%20Revenue.png)
 
 ### RFM Analysis
-![IKEA Customer Analytics - RFM Analysis by Country](screenshots/RFM-Page-by-Country.png)
-![IKEA Customer Analytics - RFM Analysis by Segments](screenshots/RFM-Page-by-Segments.png)
-
+![IKEA Customer Analytics - RFM Analysis by Country](RFM%20Page%20by%20Country.png)
+![IKEA Customer Analytics - RFM Analysis by Segments](RFM%20Page%20by%20Segment.png)
 ## Key Learnings
 
 - Working with large transaction datasets in SQL Server.
